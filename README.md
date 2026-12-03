@@ -34,6 +34,8 @@ protected your PC". Choose "More info", then "Run anyway".
 | Ctrl+Alt+Q | quit |
 
 All three are also in the tray icon menu.
+The tray menu also lists the people supporting komm64's work
+(Supporters...).
 
 ## Requirements and limits
 - 64-bit Windows 11 and a dedicated GPU. Tested on RTX 2060 class and up.
