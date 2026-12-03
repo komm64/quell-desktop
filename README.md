@@ -4,10 +4,13 @@ An experimental Windows app that sits over your whole primary screen and
 attempts to reduce rapid flashes and saturated-red flashes in videos,
 browsers and games, in real time.
 
-When nothing is flashing, the picture passes through unchanged. When the
-picture would flash too much, Quell smooths the change over time just
-enough to stay under its limit, based on its own reading of the WCAG 2.2
-flash thresholds.
+When nothing is flashing, it aims to leave the picture as it is. When the
+picture would flash too much, it tries to smooth the change over time to
+keep it under its own limit, based on its own reading of the WCAG 2.2
+flash thresholds. It does not always succeed; see [Important](#important).
+
+**Quell Desktop is not a medical device and is not certified against any
+standard. If you have photosensitive epilepsy, do not rely on it.**
 
 ## Download
 
@@ -45,8 +48,9 @@ All three are also in the tray icon menu.
 - Can add a small delay or occasional hitches.
 
 ## Privacy
-Quell Desktop does not use the network, sends no telemetry, and writes no
-files or registry settings. The 60 Hz display change is temporary and is
+Quell Desktop does not connect to the network itself; the
+quell.komm64.com link on the overlay opens your browser only if you click
+it. It sends no telemetry and writes no files or registry settings. The 60 Hz display change is temporary and is
 not saved.
 
 ## Reporting problems
