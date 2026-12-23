@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.2-demo (not released yet)
+
+- Lighter on the GPU: the filter's GPU time per frame is about a third lower (4.77 ms to 3.16 ms median on our test clip). This change on its own leaves the filtered picture as it was.
+- A brief change in screen size no longer restarts the filter's history, so suppression carries on through it.
+- When flashing keeps stopping and starting, Quell now eases off more slowly between bursts, so the filter switches on and off less often.
+
 ## 0.4.1-demo (2026-12-04)
 
 - Tray menu: "Supporters..." lists the people supporting komm64's work.
